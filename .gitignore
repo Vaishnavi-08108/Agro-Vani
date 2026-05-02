@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/
+*.json
+*.h5
+*.tflite
+
+# KisanCare Backend Secrets
+.env
+firebase_service_account.json
+venv/
+__pycache__/
+models/
+uploads/
+test_leaf.jpeg
